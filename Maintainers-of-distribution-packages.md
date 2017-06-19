@@ -1,3 +1,7 @@
+https://repology.org/metapackage/libtomcrypt/information
+
+https://maintainer.zq1.de/?pkg=libtomcrypt
+
 # List of Maintainers for distribution packages
 
 ## Debian
