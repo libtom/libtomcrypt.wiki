@@ -33,4 +33,14 @@ https://build.opensuse.org/package/show/security/libtomcrypt
 Dan Fandrich danf@mageia.org
 
 https://madb.mageia.org/package/show/application/0/name/libtomcrypt0 \
-http://svnweb.mageia.org/packages/cauldron/libtomcrypt/
+http://svnweb.mageia.org/packages/cauldron/libtomcrypt
+
+## Arch - AUR
+Andrey Vihrov <andrey.vihrov@gmail.com>
+
+https://aur.archlinux.org/packages/libtomcrypt
+
+## Slackware - slackbuilds.org
+Andrzej Telszewski <atelszewski@gmail.com>
+
+http://slackbuilds.org/repository/14.2/libraries/libtomcrypt
