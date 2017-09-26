@@ -28,3 +28,9 @@ http://www.freshports.org/security/libtomcrypt/
 Darin Perusich darin@darins.net
 
 https://build.opensuse.org/package/show/security/libtomcrypt
+
+## Mageia
+Dan Fandrich danf@mageia.org
+
+https://madb.mageia.org/package/show/application/0/name/libtomcrypt0 \
+http://svnweb.mageia.org/packages/cauldron/libtomcrypt/
