@@ -20,9 +20,10 @@ Simone Caronni negativo17@gmail.com
 http://koji.fedoraproject.org/koji/packageinfo?packageID=4700
 
 ## FreeBSD
-no official - latest changes done by gahr@FreeBSD.org
+Pietro Cerutti gahr@FreeBSD.org
 
-http://www.freshports.org/security/libtomcrypt/
+http://www.freshports.org/security/libtomcrypt \
+https://github.com/freebsd/freebsd-ports/tree/master/security/libtomcrypt
 
 ## OpenSuse
 Darin Perusich darin@darins.net
