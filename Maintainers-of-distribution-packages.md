@@ -44,4 +44,4 @@ https://aur.archlinux.org/packages/libtomcrypt
 ## Slackware - slackbuilds.org
 Andrzej Telszewski <atelszewski@gmail.com>
 
-http://slackbuilds.org/repository/14.2/libraries/libtomcrypt
+http://slackbuilds.org/repository/14.2/libraries/libtomcrypt/
