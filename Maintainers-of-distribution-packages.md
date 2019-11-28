@@ -5,16 +5,16 @@ https://maintainer.zq1.de/?pkg=libtomcrypt
 # List of Maintainers for distribution packages
 
 ## Debian
-Michael Stapelberg stapelberg@debian.org
+Nicolas Mora nicolas@babelouest.org 
 
-[@stapelberg](https://github.com/stapelberg)
+[@babelouest](https://github.com/babelouest)
 
-https://packages.debian.org/wheezy/libtomcrypt-dev
+https://tracker.debian.org/pkg/libtomcrypt
 
 ## Ubuntu
-Michael Stapelberg stapelberg@debian.org
+Nicolas Mora nicolas@babelouest.org 
 
-[@stapelberg](https://github.com/stapelberg)
+[@babelouest](https://github.com/babelouest)
 
 https://launchpad.net/ubuntu/+source/libtomcrypt
 
